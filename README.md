@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # data_playground
 
 A new Flutter project.
@@ -18,3 +19,6 @@ samples, guidance on mobile development, and a full API reference.
 =======
 # STI202303321_EkaSaputri_TugasModul4
 >>>>>>> 8dfe548dca8e41d54a3e1c67715b18cc176df778
+=======
+# STI202303321_EkaSaputri_TugasModul4
+>>>>>>> cabbd0616ab5440d01b5886181a8e6dcc0e38485
